@@ -17,3 +17,8 @@
 - **docs: resume number cross-reference table**: Table mapping each resume bullet → eval report line
 - **chore: clean up TODOs and dev artifacts**: Remove debug prints, leftover notebooks, temp files
 - **chore: final commit - DocFlow complete**: Project is interview-ready
+
+## Day 32 — 2026-12-02
+- **docs: resume number cross-reference table**: Table mapping each resume bullet → eval report line
+- **chore: clean up TODOs and dev artifacts**: Remove debug prints, leftover notebooks, temp files
+- **chore: final commit - DocFlow complete**: Project is interview-ready
